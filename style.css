@@ -1,0 +1,122 @@
+/* Global Styling */
+body {
+    font-family: 'Segoe UI', sans-serif;
+    margin: 0;
+    background: radial-gradient(circle at top, #0f2027, #203a43, #2c5364);
+    color: #ffffff;
+}
+
+/* Navigation Bar */
+nav {
+    background: rgba(0, 0, 0, 0.8);
+    padding: 15px;
+    box-shadow: 0 0 15px cyan;
+}
+
+nav h1 {
+    display: inline;
+    color: cyan;
+    text-shadow: 0 0 10px cyan;
+}
+
+nav ul {
+    float: right;
+}
+
+nav ul li {
+    display: inline;
+    margin: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: cyan;
+    text-shadow: 0 0 10px cyan;
+}
+
+/* Sections */
+section {
+    padding: 40px;
+    text-align: center;
+}
+
+/* Headings */
+h2 {
+    font-size: 32px;
+    color: cyan;
+    text-shadow: 0 0 15px cyan;
+}
+
+/* Button */
+button {
+    padding: 12px 25px;
+    background: transparent;
+    border: 2px solid cyan;
+    color: cyan;
+    cursor: pointer;
+    transition: 0.3s;
+    border-radius: 8px;
+}
+
+button:hover {
+    background: cyan;
+    color: black;
+    box-shadow: 0 0 20px cyan;
+}
+
+/* Images */
+img {
+    width: 220px;
+    margin: 15px;
+    border-radius: 12px;
+    transition: 0.4s;
+}
+
+img:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 20px cyan;
+}
+
+/* Table */
+table {
+    margin: auto;
+    border-collapse: collapse;
+    width: 50%;
+}
+
+table, th, td {
+    border: 1px solid cyan;
+}
+
+th {
+    background: cyan;
+    color: black;
+}
+
+td {
+    padding: 10px;
+}
+
+/* Form */
+input {
+    padding: 10px;
+    margin: 10px;
+    border: 1px solid cyan;
+    background: black;
+    color: white;
+}
+
+input[type="submit"] {
+    cursor: pointer;
+    background: cyan;
+    color: black;
+}
+
+input[type="submit"]:hover {
+    box-shadow: 0 0 15px cyan;
+}
